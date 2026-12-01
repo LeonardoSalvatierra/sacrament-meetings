@@ -1,9 +1,15 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import MeetingBrowser from "../../../components/MeetingBrowser";
 import MeetingSearch from "../../../components/MeetingSearch";
 import { getMeetingsPage } from "../../../lib/meetings-db";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "Meeting Programs",
+  description: "Browse and search Sunday sacrament meeting programs for Alberdi Ward.",
+};
 
 type MeetingsSearchParams = {
   query?: string | string[];

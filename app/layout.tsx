@@ -16,8 +16,15 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Alberdi Ward | Sacrament Meeting Planner",
+  title: {
+    default: "Alberdi Ward | Sacrament Meeting Planner",
+    template: "%s | Sacrament Meeting Planner",
+  },
   description: "View and print Sunday meeting programs for Alberdi Ward.",
+  metadataBase: new URL("https://sacrament-meetings-ten-theta.vercel.app"),
+  openGraph: {
+    images: [{ url: "/alberdi-ward.jpg", alt: "Alberdi Ward meetinghouse" }],
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
